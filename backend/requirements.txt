@@ -1,0 +1,6 @@
+fastapi
+uvicorn
+google-generativeai
+crewai
+python-dotenv
+requests
